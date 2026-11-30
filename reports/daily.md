@@ -1,6 +1,6 @@
 # AI Intelligence Daily
 
-Generated: 2026-11-29 07:08 UTC
+Generated: 2026-11-30 07:57 UTC
 Posts analyzed: 4
 
 ## Potential Breakouts
@@ -14,7 +14,7 @@ How to turn one customer call into 12 content ideas: 1. Extract the pain 2. Name
 - Hooks: tutorial
 - Traits: short-form, thread-like, media:thread, high-view-conversion, small-account-outperforming
 
-### 76.3 - @microagent
+### 76.2 - @microagent
 
 I replaced my weekly research workflow with 4 tiny agents. Here is the template.
 
@@ -32,7 +32,7 @@ Nobody is talking about the real AI app layer. The next wave will not look like 
 - Hooks: prediction, contrarian
 - Traits: short-form, small-account-outperforming
 
-### 73.1 - @modelwatch
+### 73.0 - @modelwatch
 
 Breaking: a new open model just crossed the practical threshold for local agent workflows. Benchmarks are not the story. Latency is.
 
