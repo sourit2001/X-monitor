@@ -1,11 +1,11 @@
 # AI Intelligence Daily
 
-Generated: 2026-11-30 07:57 UTC
+Generated: 2026-12-01 15:52 UTC
 Posts analyzed: 4
 
 ## Potential Breakouts
 
-### 76.8 - @builderdaily
+### 76.7 - @builderdaily
 
 How to turn one customer call into 12 content ideas: 1. Extract the pain 2. Name the old behavior 3. Show the new workflow 4. Add proof 5. Ask a sharper question
 
