@@ -1,6 +1,6 @@
 # AI Intelligence Daily
 
-Generated: 2026-12-02 21:23 UTC
+Generated: 2026-12-04 00:56 UTC
 Posts analyzed: 4
 
 ## Potential Breakouts
@@ -32,7 +32,7 @@ Nobody is talking about the real AI app layer. The next wave will not look like 
 - Hooks: prediction, contrarian
 - Traits: short-form, small-account-outperforming
 
-### 73.0 - @modelwatch
+### 72.9 - @modelwatch
 
 Breaking: a new open model just crossed the practical threshold for local agent workflows. Benchmarks are not the story. Latency is.
 
