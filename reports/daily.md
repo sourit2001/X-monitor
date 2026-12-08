@@ -1,6 +1,6 @@
 # AI Intelligence Daily
 
-Generated: 2026-12-07 07:51 UTC
+Generated: 2026-12-08 10:47 UTC
 Posts analyzed: 4
 
 ## Potential Breakouts
@@ -23,7 +23,7 @@ I replaced my weekly research workflow with 4 tiny agents. Here is the template.
 - Hooks: tutorial, resource
 - Traits: short-form, media:image, high-view-conversion, small-account-outperforming
 
-### 73.0 - @aifounder
+### 72.9 - @aifounder
 
 Nobody is talking about the real AI app layer. The next wave will not look like chatbots. It will look like invisible workflows.
 
