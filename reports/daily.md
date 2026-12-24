@@ -1,11 +1,11 @@
 # AI Intelligence Daily
 
-Generated: 2026-12-23 05:49 UTC
+Generated: 2026-12-24 05:53 UTC
 Posts analyzed: 4
 
 ## Potential Breakouts
 
-### 76.6 - @builderdaily
+### 76.5 - @builderdaily
 
 How to turn one customer call into 12 content ideas: 1. Extract the pain 2. Name the old behavior 3. Show the new workflow 4. Add proof 5. Ask a sharper question
 
@@ -32,7 +32,7 @@ Nobody is talking about the real AI app layer. The next wave will not look like 
 - Hooks: prediction, contrarian
 - Traits: short-form, small-account-outperforming
 
-### 72.4 - @modelwatch
+### 72.3 - @modelwatch
 
 Breaking: a new open model just crossed the practical threshold for local agent workflows. Benchmarks are not the story. Latency is.
 
